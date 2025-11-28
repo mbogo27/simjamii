@@ -4,3 +4,4 @@ numpy
 plotly
 dicebear
 faker
+networkx
